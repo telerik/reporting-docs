@@ -37,6 +37,7 @@ To exclude a report item and its descendants from the HTML5 accessibility tree, 
 
 When HTML5 accessibility is enabled, ignored items remain visible in the report and in the DOM. Telerik Reporting adds `aria-hidden="true"` to every element in the ignored subtree, so screen readers skip the content. This applies to both HTML5 and `HTML5Interactive` output.
 
+To mark a `TextBox` or `HtmlTextBox` as a heading, set its `AccessibleRole` property to `heading1` through `heading6`, or to `heading` for level one. With accessibility enabled, the HTML5 renderer emits `role="heading"` with the corresponding `aria-level` attribute. For the supported values and the table-cell behavior, see [Heading Levels in Report Content](slug:telerikreporting/using-reports-in-applications/display-reports-in-applications/web-application/accessibility#heading-levels-in-report-content).
 ### Pagination
 
 Page size is calculated based on whether the report is rendered for **Interactive view** or **Print Preview**.
@@ -75,3 +76,4 @@ The following rendering specifics apply to MHTML:
 - [Export Formats](slug:telerikreporting/using-reports-in-applications/export-and-configure/export-formats)
 - [Telerik Reporting Configuration Section](slug:telerikreporting/using-reports-in-applications/export-and-configure/configure-the-report-engine/overview)
 - [Device Information Settings](slug:telerikreporting/using-reports-in-applications/export-and-configure/configure-the-export-formats/overview)
+- [Accessibility Overview](slug:telerikreporting/using-reports-in-applications/display-reports-in-applications/web-application/accessibility)

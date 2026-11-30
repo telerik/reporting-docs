@@ -43,8 +43,11 @@ Setting `AccessibleRole` to `Ignored` on a container excludes the container and 
 
 A normal container can also contain both ignored and accessible children.
 
+The `Ignored` role takes precedence over heading roles. A heading text box inside an ignored container produces no heading tag in PDF and no heading role in HTML5.
+
 ## See Also
 
 - [Use reporting constants in expressions](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/constants)
 - [AccessibleRole property](/api/Telerik.Reporting.ReportItemBase#Telerik_Reporting_ReportItemBase_AccessibleRole)
 - [AccessibleRoles enum](/api/Telerik.Reporting.AccessibleRoles)
+- [Heading Levels in Report Content](slug:telerikreporting/using-reports-in-applications/display-reports-in-applications/web-application/accessibility#heading-levels-in-report-content)

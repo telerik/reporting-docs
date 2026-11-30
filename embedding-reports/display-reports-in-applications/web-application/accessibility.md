@@ -70,6 +70,29 @@ As of Telerik Reporting version **R1 2023 SP1**, all report items have an additi
 
 > It is important to remember that, currently, the [ARIA Table pattern](https://www.w3.org/WAI/ARIA/apg/patterns/table/) is implemented only when the **HTML5 Interactive** _(not paged)_ rendering is used. Thus, when a report is displayed with **paged** HTML, no [ARIA Roles](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles) will be added, and instead additional information will be shown in the **aria-labels** of Table/Crosstab items and their relatives, as described in the bullet points above.
 
+## Heading Levels in Report Content
+
+With accessibility enabled, set `AccessibleRole` on a `TextBox` or `HtmlTextBox` to identify a heading in HTML5 and PDF output. Both interactive and paged HTML5 output support the following values:
+
+| Role value | HTML role | HTML level | PDF tag |
+| --- | --- | --- | --- |
+| `heading` or `heading1` | `heading` | `aria-level="1"` | `/H1` |
+| `heading2` | `heading` | `aria-level="2"` | `/H2` |
+| `heading3` | `heading` | `aria-level="3"` | `/H3` |
+| `heading4` | `heading` | `aria-level="4"` | `/H4` |
+| `heading5` | `heading` | `aria-level="5"` | `/H5` |
+| `heading6` | `heading` | `aria-level="6"` | `/H6` |
+
+Matching uses an ordinal, case-insensitive comparison. For example, `HeAdInG2` identifies a level-two heading. Do not add leading or trailing whitespace. Values such as `heading0` and `heading7` are not heading aliases.
+
+The renderer emits `role="heading"` with the corresponding `aria-level`, not `role="heading2"`. Other explicit role values retain their existing behavior. Use valid ARIA roles when you provide a value outside this heading contract.
+
+In interactive HTML5 output, a heading text box can also be a table cell. The text box keeps `role="heading"` and its `aria-level`. Telerik Reporting adds a separate element with the `cell`, `rowheader`, or `columnheader` role, and that element owns the heading through `aria-owns`. The table row ownership and header relationships remain intact.
+
+Choose heading levels that reflect the document hierarchy. Start with a level-one heading and do not skip levels. For example, do not follow `heading1` with `heading3`. The renderer does not infer levels from text styles or validate the hierarchy. These aliases do not add native heading-level metadata to XAML or Windows Forms output.
+
+For PDF-specific behavior, see [Accessible Headings in PDF Output](slug:telerikreporting/designing-reports/rendering-and-paging/design-considerations-for-report-rendering/pdf-rendering-design-considerations#accessible-headings).
+
 ## Known issues
 
 Most of the currently known issues are due to the fact that the widely used screen readers behave differently with different browsers. Additionally, the most common browsers support accessible content to a various extent. The following table shows the known issues by browser and screen reader (where applicable):
@@ -84,3 +107,8 @@ Most of the currently known issues are due to the fact that the widely used scre
 | Edge            | Narrator      | Document map items are not read.                            |
 
 Note that software vendors consistently upgrade and improve their products, so any of the above issues can be fixed by a third-party program update.
+
+## See Also
+
+- [PDF Rendering](slug:telerikreporting/designing-reports/rendering-and-paging/design-considerations-for-report-rendering/pdf-rendering-design-considerations)
+- [Excluding Report Items from the Accessibility Tree](slug:telerikreporting/designing-reports/exclude-report-items-from-accessibility-tree)

@@ -140,6 +140,26 @@ When **EnableAccessibility** is **true**, Telerik Reporting omits ignored items 
 
 > important Merged table cells might not be interpreted correctly by accessibility assessment tools resulting in warnings about those structure elements.
 
+## Accessible Headings
+
+With `EnableAccessibility` set to `true`, use `AccessibleRole` on a `TextBox` or `HtmlTextBox` to specify its heading level. Set `heading1` through `heading6` to produce the corresponding `/H1` through `/H6` PDF tags. The alias `heading` produces `/H1`.
+
+The values use an ordinal, case-insensitive comparison. For example, `HeAdInG3` produces `/H3`. Leading or trailing whitespace and levels outside one through six are not supported heading aliases.
+
+PDF output retains table header and data-cell tags when a cell contains a heading. The heading tag appears inside its `/TH` or `/TD` cell. Ignored content remains excluded from the structure tree.
+
+Choose levels that reflect the logical hierarchy. The renderer does not infer heading levels from font size, bold text, or style names. It does not validate the heading hierarchy or add a dedicated heading-level property to the designer.
+
+> important PDF/UA validators, such as the PDF Accessibility Checker (PAC), report an error when the first heading in the document is not `/H1` or when the document skips a heading level. For example, a `/H3` tag that directly follows a `/H1` tag fails validation. Assign the heading levels in reading order, starting with `heading1`.
+
+A heading text box with an empty value produces no heading tag.
+
+Heading tags do not create PDF bookmarks. Set `DocumentMapText` separately when the heading also needs a bookmark.
+
+The same values produce valid heading roles and levels in [HTML5 Report Content](slug:telerikreporting/using-reports-in-applications/display-reports-in-applications/web-application/accessibility#heading-levels-in-report-content). In interactive HTML5 output, a heading in a table cell keeps both its heading role and its cell role.
+
+These aliases do not add native heading-level metadata to XAML or Windows Forms output. Other rendering extensions retain their existing role behavior.
+
 ## SVG Rendering
 
 The PDF rendering extension can render SVG images in either vector-based or raster-based graphic primitives.
@@ -159,3 +179,5 @@ The PDF rendering extension does support [Report Watermarks](slug:telerikreporti
 - [Telerik Reporting Configuration Section](slug:telerikreporting/using-reports-in-applications/export-and-configure/configure-the-report-engine/overview)
 - [Device Information Settings](slug:telerikreporting/using-reports-in-applications/export-and-configure/configure-the-export-formats/overview)
 - [PDF Device Information Settings](slug:telerikreporting/using-reports-in-applications/export-and-configure/configure-the-export-formats/pdf-device-information-settings)
+- [Heading Levels in Report Content](slug:telerikreporting/using-reports-in-applications/display-reports-in-applications/web-application/accessibility#heading-levels-in-report-content)
+- [Excluding Report Items from the Accessibility Tree](slug:telerikreporting/designing-reports/exclude-report-items-from-accessibility-tree)

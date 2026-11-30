@@ -28,3 +28,4 @@ This section lets you specify the working directory of the Report Designer via a
 
 * [Configure the Standalone Report Designer](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/standalone-report-designer/configuration/overview)
 * [Extending Report Designer](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/standalone-report-designer/configuration/extending-report-designer)
+* [Troubleshoot configuration errors that prevent the Standalone Report Designer from starting]({%slug standalone-report-designer-does-not-start-after-configuration-changes%})

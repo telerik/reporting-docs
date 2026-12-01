@@ -11,9 +11,8 @@ res_type: kb
 ## Environment
 
 | Version | Product | Author | 
-| ---- | ---- | ---- | 
-
-| 20.3.26.1110 | Telerik Reporting |[Desislava Yordanova](https://www.telerik.com/blogs/author/desislava-yordanova)| 
+| ---- | ---- | ---- |
+| 20.3.26.1110 | Telerik Reporting |[Desislava Yordanova](https://www.telerik.com/blogs/author/desislava-yordanova)|
 
 ## Description
 

@@ -16,7 +16,7 @@ res_type: kb
 
 ## Description
 
-The REST Service throws a `PathTooLongException`, `OperationCanceledException`, or an error stating that the specified path or filename is too long. The problem can appear after you deploy or upgrade the application, even when the visible application path appears short.
+The REST Service throws a `PathTooLongException` or an error stating that the specified path or filename is too long. An `OperationCanceledException` can accompany this failure, but it does not identify a path-length problem on its own. Confirm that the logs or inner exception report a path-length error before applying this solution. The problem can appear after you deploy or upgrade the application, even when the visible application path appears short.
 
 The REST Service can create additional directories and filenames below its storage directory. Check the complete generated path, not only the application root path.
 
@@ -32,17 +32,15 @@ Configure `FileStorage` to use a short directory on the server.
 
 1. Create a directory with a short path outside deeply nested application folders.
 2. Grant the IIS Application Pool identity read, write, and modify permissions on the directory.
-3. Set the directory when you configure the REST Service:
+3. Locate the existing `ReportServiceConfiguration` that the REST Service uses.
 
-```csharp
-var reportServiceConfiguration = new Telerik.Reporting.Services.ReportServiceConfiguration
-{
-    HostAppId = "ReportingApplication",
-    ReportSourceResolver = reportSourceResolver,
-    Storage = new Telerik.Reporting.Cache.File.FileStorage(
-        @"C:\ReportingCache")
-};
-```
+    For ASP.NET, update the configuration assigned to the controller's `ReportServiceConfiguration` property. For ASP.NET Core, update the `IReportServiceConfiguration` registration in `Program.cs` or `Startup.cs`.
+
+    Replace only the `Storage` entry in its object initializer with the following line. Retain the existing `HostAppId`, report source resolver, and other settings:
+
+    ```csharp
+    Storage = new Telerik.Reporting.Cache.File.FileStorage(@"C:\ReportingCache"),
+    ```
 
 4. Restart the application and render the report again.
 

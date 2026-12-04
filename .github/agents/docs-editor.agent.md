@@ -263,7 +263,7 @@ Follow these editorial constraints:
   consolidate them to one authoritative value instead of preserving the
   duplicates.
 - Do not add HTML `<meta>` tags to the markdown body.
-- Keep all `{%slug ...%}` cross-reference links intact.
+- Keep all `slug:...` cross-reference links intact.
 - Maintain heading hierarchy (`##` → `###`); do not add or remove heading levels
   unless the feedback or a structural violation specifically requires it.
 - Preserve existing heading text when it is already compliant. Rename a heading

@@ -70,7 +70,7 @@ Links connect articles and help readers navigate the documentation. Well-crafted
 Use the Jekyll slug syntax for internal links between documentation articles:
 
 ```markdown
-For more information, see [Exporting to PDF]({%slug radpdfprocessing-export-to-pdf%}).
+For more information, see [Exporting to PDF](slug:radpdfprocessing-export-to-pdf).
 ```
 
 This syntax resolves the slug to the correct URL regardless of the article's file location, making links resilient to file moves.
@@ -91,8 +91,8 @@ Anchor text (the visible text of a link) must be **descriptive and self-explanat
 Do not copy article titles verbatim as anchor text. Paraphrase them to fit the context of the surrounding sentence:
 
 ```markdown
-❌ See [Exporting to PDF Format Using PdfFormatProvider in Telerik Document Processing]({%slug ...%}).
-✅ See [how to export documents to PDF]({%slug ...%}).
+❌ See [Exporting to PDF Format Using PdfFormatProvider in Telerik Document Processing](slug:...).
+✅ See [how to export documents to PDF](slug:...).
 ```
 
 ### Varied Anchor Text
@@ -100,8 +100,8 @@ Do not copy article titles verbatim as anchor text. Paraphrase them to fit the c
 When linking to the same resource from multiple places, vary the anchor text. Identical anchor text across a site hurts SEO and confuses readers.
 
 ```markdown
-First occurrence: See [PDF export options]({%slug ...%}) for compression settings.
-Second occurrence: The [PdfFormatProvider configuration guide]({%slug ...%}) explains all available settings.
+First occurrence: See [PDF export options](slug:...) for compression settings.
+Second occurrence: The [PdfFormatProvider configuration guide](slug:...) explains all available settings.
 ```
 
 ### External Links
@@ -142,7 +142,7 @@ When reviewing an article for metadata and links, verify:
 - [ ] For standard documentation articles only, the `title` matches the H1 heading in the article body (if they differ, adjust the H1 — do not change the `title` metadata); exclude KB articles from this check
 - [ ] The `description` is between 120 and 150 characters, a complete sentence, and unique
 - [ ] The `slug` is lowercase, hyphen-separated, and unique
-- [ ] Internal links use the `{%slug ...%}` syntax
+- [ ] Internal links use the `slug:...` syntax
 - [ ] Anchor text is descriptive (no "click here", "this article", "link")
 - [ ] Article titles are paraphrased in anchor text, not copied verbatim
 - [ ] Anchor text varies when linking to the same resource multiple times

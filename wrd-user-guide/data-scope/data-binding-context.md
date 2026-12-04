@@ -40,9 +40,9 @@ Think of data scope levels like a set of nested containers—each one holds a sp
 
 The Available Options for passing data to a SubReport are:
 
-* Own DataSource&mdash;When the SubReport refers to a separate report (.trdp file) that has its own data source and you pass parameters and let the SubReport query its own data. This is the most common method. A similar approach is demonstrated in [Creating Master-Detail Reports]({%slug  web-report-designer-user-guide-creating-master-detail-report%}) where the master report contains a table with Categories data. The SubReport displays Products records filtered by the respective CategoryID.
+* Own DataSource&mdash;When the SubReport refers to a separate report (.trdp file) that has its own data source and you pass parameters and let the SubReport query its own data. This is the most common method. A similar approach is demonstrated in [Creating Master-Detail Reports](slug:web-report-designer-user-guide-creating-master-detail-report) where the master report contains a table with Categories data. The SubReport displays Products records filtered by the respective CategoryID.
 * Setting the SubReport Data Source from the Parent Report&mdash;The SubReport item exposes a DataSource property that allows the parent report to supply data directly to the inner report. When this property is set on the SubReport item, the provided data source is used during report processing instead of the data source defined in the SubReport’s report definition.
-* Passing Data from the Parent&mdash;You can also use a DataObject as a data source for nested data items, meaning the child item’s entire data source can derive from the parent. A common scenario is when a parent data row contains a JSON column with child items. A similar approach is demonstrated in [Creating Nested Hierarchy with SubReports]({%slug wrd-user-guide-create-nested-hierarchy-with-subreport%}).
+* Passing Data from the Parent&mdash;You can also use a DataObject as a data source for nested data items, meaning the child item’s entire data source can derive from the parent. A common scenario is when a parent data row contains a JSON column with child items. A similar approach is demonstrated in [Creating Nested Hierarchy with SubReports](slug:wrd-user-guide-create-nested-hierarchy-with-subreport).
 
 ## Data Scope in Expressions
 
@@ -51,17 +51,17 @@ The data scope directly affects how expressions behave. The same expression can 
 * **Field access** and **simple expressions** (like `=Fields.Amount`) run in the default scope, so inside a detail row it refers to the current record; inside a group footer it refers to the current group instance.
 * **Aggregates** (like `=Sum(Fields.Amount)`) calculate over the current data scope by default. That is why the same `=Sum(Fields.Amount)` expression returns a group subtotal when placed in a group footer, but returns the grand total when placed in the report footer.
 
-The Reporting engine provides the [Exec]({%slug telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions%}) aggregate function to perform calculations outside the current data or item scope. Unlike typical aggregate functions such as Sum, Avg, or Count, which operate only on the current data scope, Exec allows you to reference another parent’s scope.
+The Reporting engine provides the [Exec](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions) aggregate function to perform calculations outside the current data or item scope. Unlike typical aggregate functions such as Sum, Avg, or Count, which operate only on the current data scope, Exec allows you to reference another parent’s scope.
 This makes Exec extremely useful when you need to display aggregated values in headers, footers, textboxes, or other parts of the report where normal aggregates are not allowed.
 
 ```Expression
 =Exec("ReportItemName", AggregateExpression)
 ```
 
-|Parameter|Description|
-|----|----|
-|`ReportItemName`|The name of the parent (one or more levels up the hierarchy) data item (for example, a table, group, or list) that defines the scope.|
-|`AggregateExpression`|A valid aggregate function (for example, Sum(Fields.Price), Avg(Fields.Quantity)).|
+| Parameter             | Description                                                                                                                           |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `ReportItemName`      | The name of the parent (one or more levels up the hierarchy) data item (for example, a table, group, or list) that defines the scope. |
+| `AggregateExpression` | A valid aggregate function (for example, Sum(Fields.Price), Avg(Fields.Quantity)).                                                    |
 
 The following example shows how to display Total Sales in a TextBox placed in the header:
 
@@ -94,13 +94,13 @@ Two common patterns for using an independent data scope are:
 * Master-Detail (Parent-Child)&mdash;A parent Table uses **DataSource A**. Inside the detail row, a child Table, List, or Graph sets its own **DataSource B**, filtered by a key from the parent row. To pass the parent row's value to the child data source, use `=ReportItem.DataObject.CustomerId` or `=Fields.CustomerId` as a data source parameter. The child item then shows only the rows that match the current parent row.
 * SubReport&mdash;A SubReport is self-contained by design. You pass a parameter from the parent (for example, an `OrderId`) and the SubReport uses its own data source filtered by that parameter. This pattern is ideal when the same SubReport is reused across multiple parent reports.
 
->note See the [Creating Master-Detail Reports]({%slug  web-report-designer-user-guide-creating-master-detail-report%}) tutorial.
+>note See the [Creating Master-Detail Reports](slug:web-report-designer-user-guide-creating-master-detail-report) tutorial.
 
 <img style="border: 1px solid gray;" src="images/own-data-context.png" alt="Independent Data Scope" /> 
 
 ## See Also
 
-* [Using ReportItem.DataObject]({%slug telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions%}) 
-* [Data scope related functions]({%slug telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions%})
-* [Data Scope in Expressions]({%slug data-scope-in-expressions%})
-* [Data Scope in Filters]({%slug data-scope-in-filters%})
+* [Using ReportItem.DataObject](slug:telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions)
+* [Data scope related functions](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions)
+* [Data Scope in Expressions](slug:data-scope-in-expressions)
+* [Data Scope in Filters](slug:data-scope-in-filters)

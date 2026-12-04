@@ -117,7 +117,7 @@ telerik logout
 
 ## Get License Key
 
-To download or update your [Telerik license key]({%slug license-key%}), use the `license get-key` command:
+To download or update your [Telerik license key](slug:license-key), use the `license get-key` command:
 
 ```powershell
 telerik license get-key
@@ -182,7 +182,7 @@ This command installs and configures only the Telerik Reporting MCP server and t
 
 ## Set Up Telerik NuGet Feed
 
-To [add the Telerik NuGet server to your package sources]({%slug telerikreporting/using-reports-in-applications/install-with-nuget-packages%}), use the `nuget config` command:
+To [add the Telerik NuGet server to your package sources](slug:telerikreporting/using-reports-in-applications/install-with-nuget-packages), use the `nuget config` command:
 
 ```powershell
 telerik nuget config

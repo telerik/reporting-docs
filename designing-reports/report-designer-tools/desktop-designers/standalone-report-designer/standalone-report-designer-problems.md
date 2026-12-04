@@ -47,7 +47,7 @@ When the Standalone Report Designer crashes while working with Telerik Reporting
 
 After you generate the log files from the above steps, archive them and attach them to a support ticket. Include the steps which have to be followed in order to reproduce the issue.
 
-For configuration errors that prevent the designer from starting, see [Standalone Report Designer does not start after configuration changes]({%slug standalone-report-designer-does-not-start-after-configuration-changes%}).
+For configuration errors that prevent the designer from starting, see [Standalone Report Designer does not start after configuration changes](slug:standalone-report-designer-does-not-start-after-configuration-changes).
 
 ## The report cannot be opened in the Standalone Report Designer
 

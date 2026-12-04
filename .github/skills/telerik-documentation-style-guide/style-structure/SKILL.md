@@ -45,8 +45,8 @@ Content here.
 
 ## See Also
 
-* [Related Article Title]({%slug related-article-slug%})
-* [Another Related Article]({%slug another-slug%})
+* [Related Article Title](slug:related-article-slug)
+* [Another Related Article](slug:another-slug)
 ```
 
 ### Structural Rules

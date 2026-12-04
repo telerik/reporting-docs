@@ -79,6 +79,32 @@ This section explains the differences between both versions of Standalone Report
 
     For further information about controlling the `RollForward` behavior at runtime, check the related Microsoft documentation article section [Control roll-forward behavior](https://learn.microsoft.com/en-us/dotnet/core/versions/selection#control-roll-forward-behavior).
 
+## Changing the Theme
+
+The Standalone Report Designer supports a light and a dark application theme. Choose the theme that fits your working environment or match it to the Windows color settings.
+
+To change the theme:
+
+1. Click the `File` tab, then click `Options`.
+2. Select the `General` tab.
+3. Select a value from the `Theme` dropdown.
+
+The `Theme` dropdown provides the following values:
+
+- `Light` - Applies a light interface. This is the default theme.
+- `Dark` - Applies a dark interface across the designer shell, dialogs, and tool windows.
+- `System` - Matches the Windows setting for app theme and switches automatically when that setting changes.
+
+![Telerik Reporting Standalone Report Designer Options dialog showing the Theme dropdown with Light, Dark, and System values on the General tab.](images/Designer/srd-net-dark-theme-switcher.png "The Theme dropdown on the General tab of the Options dialog")
+
+The theme change applies after you restart the Standalone Report Designer. The designer automatically asks for confirmation to restart when you select a different `Theme` value.
+
+![Telerik Reporting Standalone Report Designer design surface with the dark theme applied to the ribbon, tool windows, and report workspace.](images/Designer/srd-net-dark-theme-design-view.png "The design workspace with the dark theme applied")
+
+> The `Theme` setting changes only the designer interface. It does not affect the styles, colors, or rendered output of the reports that you design.
+
+> If Windows High Contrast mode is active, the Standalone Report Designer always uses the light theme, regardless of the selected `Theme` value.
+
 ## Major UI Elements in the Standalone Report Designer
 
 ![Telerik Reporting Standalone Report Designer highlighting the view tab, report selector, rulers, report sections, component tray, and preview controls.](images/Designer/standalone-report-designer-overview.png "The major UI elements of the Standalone Designer")

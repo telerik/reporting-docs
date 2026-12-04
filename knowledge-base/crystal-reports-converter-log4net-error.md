@@ -41,7 +41,7 @@ Complete the following steps in the computer where you run the conversion:
    * For the Standalone Report Designer, update `Telerik.ReportDesigner.exe.config` or `Telerik.ReportDesigner.x86.exe.config` next to the executable that you run.
    * For the Visual Studio Report Designer, update `devenv.exe.config` in the Visual Studio installation directory.
 
-   The redirects must point to the Crystal Reports Runtime assemblies installed on the computer. If you redirect `log4net.dll`, use the public key token of the installed assembly in the redirect. See [the Crystal Reports converter configuration guidance](slug:telerikreporting/designing-reports/converting-reports-from-other-reporting-solutions/crystal-reports-converter) for the binding-redirect structure.
+   The redirects must point to the Crystal Reports Runtime assemblies installed on the computer. A binding redirect changes the assembly version, not its public key token. Redirect `log4net.dll` only to a compatible version with the requested public key token (`692fbea5521e1304` for the error above). If the installed assembly has a different token, install or repair the Crystal Reports Runtime that supplies the required assembly identity. See [the Crystal Reports converter configuration guidance](slug:telerikreporting/designing-reports/converting-reports-from-other-reporting-solutions/crystal-reports-converter) for the binding-redirect structure.
 
 4. Match the application architecture to the Crystal Reports Runtime architecture:
 
@@ -56,4 +56,4 @@ Complete the following steps in the computer where you run the conversion:
 ## See Also
 
 * [Converting SAP Crystal Reports](slug:telerikreporting/designing-reports/converting-reports-from-other-reporting-solutions/crystal-reports-converter)
-* [Configuring Crystal Reports binding redirects](slug:converting-reports-from-various-versions-of-crystalreports)
+* [Legacy Crystal Reports binding redirects for Telerik Reporting R3 2019 and earlier](slug:converting-reports-from-various-versions-of-crystalreports)

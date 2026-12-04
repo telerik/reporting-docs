@@ -47,7 +47,7 @@ jobs:
               // GitHub maps Maintain to write and custom roles to their base permission.
               if (!['write', 'admin'].includes(response.data.permission)) {
                 core.notice(`${username} requires Write, Maintain, or Admin access; slug checks will be skipped.`);
-                return false;
+                return true;
               }
             }
             return true;

@@ -15,7 +15,7 @@ position: 2
 
 You can filter data at multiple levels in your report. Each data level controls which records are available to the next level down. Parent scopes (like Tables) inherit all data unless you filter them. Child scopes (like Groups) inherit parent data (filtered or not) and can apply additional filters to the inherited data. 
 
-This article builds on the example demonstrated in [Data Scope in Expressions]({%slug data-scope-in-expressions%}), which demonstrates how expressions in group-level scopes default to operating over the subset of records belonging to the group. Aggregates placed outside the group (like table header/footer) compute over all records that the Table receives. That is why for the *Grand total we calculated 2850*, for **Accessories**, *Subtotal Amount is 150* and for **Electronics**, the *Subtotal Amount is 2700*.
+This article builds on the example demonstrated in [Data Scope in Expressions](slug:data-scope-in-expressions), which demonstrates how expressions in group-level scopes default to operating over the subset of records belonging to the group. Aggregates placed outside the group (like table header/footer) compute over all records that the Table receives. That is why for the *Grand total we calculated 2850*, for **Accessories**, *Subtotal Amount is 150* and for **Electronics**, the *Subtotal Amount is 2700*.
 
 <img style="border: 1px solid gray;" src="images/preview-add-group-grand-total-sum.png" alt="Preview Grand Total" />
 
@@ -67,6 +67,6 @@ Filter the groups now to show products with a greater amount than 500:
 
 ## See Also
 
-* [Using ReportItem.DataObject]({%slug telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions%}) 
-* [Data scope related functions]({%slug telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions%})
-* [Data Scope in Expressions]({%slug data-scope-in-expressions%})
+* [Using ReportItem.DataObject](slug:telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions)
+* [Data scope related functions](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions)
+* [Data Scope in Expressions](slug:data-scope-in-expressions)

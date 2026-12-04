@@ -39,5 +39,5 @@ This workaround targets the command names rendered by the Angular Report Viewer.
 
 ## See Also
 
-- [Selective export of Angular Report Viewer reports]({%slug how-to-customize-export-options-of-angular-report-viewer%})
-- [Hide/Change HTML5 Report Viewer toolbar buttons]({%slug hide-or-change-html5-report-viewer-toolbar-buttons%})
+- [Selective export of Angular Report Viewer reports](slug:how-to-customize-export-options-of-angular-report-viewer)
+- [Hide/Change HTML5 Report Viewer toolbar buttons](slug:hide-or-change-html5-report-viewer-toolbar-buttons)

@@ -63,7 +63,7 @@ Optional section for caveats, limitations, or additional context.
 
 ## See Also
 
-* [Related Article]({%slug related-slug%})
+* [Related Article](slug:related-slug)
 ```
 
 ### 2. Troubleshooting Articles
@@ -113,7 +113,7 @@ Optional section for workarounds, known limitations, or related issues.
 
 ## See Also
 
-* [Related Article]({%slug related-slug%})
+* [Related Article](slug:related-slug)
 ```
 
 ### 3. CVE / Security Articles
@@ -148,7 +148,7 @@ Every KB article must be **self-sufficient** — a reader should be able to foll
 
 ### Working Links
 
-- All internal links must use the `{%slug ...%}` syntax.
+- All internal links must use the `slug:...` syntax.
 - All external links must be verified and open in a new tab.
 - No orphaned links — every link must point to a live, relevant destination.
 
@@ -202,7 +202,7 @@ FAQ sections answer common questions concisely within a feature article or as st
    ## How Do I Set Custom Page Margins?
 
    Use the `PageMargins` property of the `RadFixedPage` class. For step-by-step
-   instructions, see [Configuring Page Layout]({%slug page-layout-configuration%}).
+   instructions, see [Configuring Page Layout](slug:page-layout-configuration).
    ```
 
 ## Quick Checklist

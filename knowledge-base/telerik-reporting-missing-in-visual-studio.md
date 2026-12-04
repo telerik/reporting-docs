@@ -57,6 +57,6 @@ If the extensions are not listed, locate `Telerik.Reporting.VsX.vsix` in `%progr
 
 ## See Also
 
-- [Visual Studio extensions for Telerik Reporting]({%slug reporting-integration-with-visual-studio%})
-- [Troubleshooting Visual Studio Report Designer problems]({%slug telerikreporting/designing-reports/report-designer-tools/desktop-designers/visual-studio-report-designer/visual-studio-problems%})
-- [Telerik Reporting installation approaches]({%slug telerikreporting/installation%})
+- [Visual Studio extensions for Telerik Reporting](slug:reporting-integration-with-visual-studio)
+- [Troubleshooting Visual Studio Report Designer problems](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/visual-studio-report-designer/visual-studio-problems)
+- [Telerik Reporting installation approaches](slug:telerikreporting/installation)

@@ -57,7 +57,7 @@ If the error continues, ask your server administrator to verify whether the Wind
 
 The custom `FileStorage` directory must be writable by the identity that runs the application. Do not use a directory that the application cannot access.
 
-The short-path configuration does not make `FileStorage` suitable for a multi-instance deployment. Review the [REST Service storage options]({%slug telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/rest-service-storage/overview%}) before selecting a different storage implementation.
+The short-path configuration does not make `FileStorage` suitable for a multi-instance deployment. Review the [REST Service storage options](slug:telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/rest-service-storage/overview) before selecting a different storage implementation.
 
 ## See Also
 

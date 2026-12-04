@@ -53,7 +53,7 @@ By following the steps below, you can build a sample report that will help you u
 
 	<img style="border: 1px solid gray;" src="images/preview-table-without-groups.png" alt="Preview Table Without Groups" /> 
 
-1. Add a Row Group by **Category** using the [Table Context Menu]({%slug telerikreporting/designing-reports/report-designer-tools/web-report-designer/tools/table-context-menu%}).
+1. Add a Row Group by **Category** using the [Table Context Menu](slug:telerikreporting/designing-reports/report-designer-tools/web-report-designer/tools/table-context-menu).
 
 	<img style="border: 1px solid gray;" src="images/table-context-menu.png" alt="Table Context Menu" />  
 	<img style="border: 1px solid gray;" src="images/table-add-group.png" alt="Table Add Group" /> 
@@ -81,6 +81,6 @@ By following the steps below, you can build a sample report that will help you u
 
 ## See Also
 
-* [Using ReportItem.DataObject]({%slug telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions%}) 
-* [Data scope related functions]({%slug telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions%})
-* [Data Scope in Filters]({%slug data-scope-in-filters%})
+* [Using ReportItem.DataObject](slug:telerikreporting/designing-reports/connecting-to-data/data-items/how-to-use-the-reportitem.dataobject-property-in-expressions)
+* [Data scope related functions](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/data-functions)
+* [Data Scope in Filters](slug:data-scope-in-filters)

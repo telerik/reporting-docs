@@ -11,8 +11,8 @@ res_type: kb
 
 ## Environment
 
-| Product |
-|---|
+| Product                      |
+| ---------------------------- |
 | Progress® Telerik® Reporting |
 
 ## Description
@@ -23,14 +23,19 @@ How can I create a Master-Detail report by using a `SubReport` report item that 
 
 To achieve the desired scenario:
 
-1. [Create the detail report](#creating-the-detail-report)
-1. [Create a report parameter and a filter that uses the report parameter](#configuring-the-report-parameter-and-filter)
-1. [Create the master report](#creating-the-master-report)
-1. [Configure the SubReport item](#configuring-the-subreport-item)
+- [Environment](#environment)
+- [Description](#description)
+- [Solution](#solution)
+  - [Creating the Detail Report in Visual Studio Report Designer](#creating-the-detail-report-in-visual-studio-report-designer)
+  - [Configuring the Report Parameter and Filter](#configuring-the-report-parameter-and-filter)
+  - [Creating the Master Report](#creating-the-master-report)
+  - [Configuring the SubReport Item](#configuring-the-subreport-item)
+  - [Creating a Master-Detail Layout with a Table and Nested Row Groups](#creating-a-master-detail-layout-with-a-table-and-nested-row-groups)
+- [See Also](#see-also)
 
 For an alternative approach that requires no separate detail report, see [Creating a Master-Detail Layout with a Table and Nested Row Groups](#creating-a-master-detail-layout-with-a-table-and-nested-row-groups). Choose this approach when you want to keep the master-detail data and layout in a single report.
 
-The examples require an AdventureWorks database and a configured SQL data connection. The master report data consists of product categories from the database, and the detail report displays product names and numbers. The example uses the [report parameter]({%slug telerikreporting/designing-reports/connecting-to-data/report-parameters/overview%}) to filter the detail report by a product category.
+The examples require an AdventureWorks database and a configured SQL data connection. The master report data consists of product categories from the database, and the detail report displays product names and numbers. The example uses the [report parameter](slug:telerikreporting/designing-reports/connecting-to-data/report-parameters/overview) to filter the detail report by a product category.
 
 ### Creating the Detail Report in Visual Studio Report Designer
 
@@ -42,7 +47,7 @@ The examples require an AdventureWorks database and a configured SQL data connec
 
 1. In the upper-left corner of the design surface, click the report selector to select the report.
 
-1. Navigate to the `DataSource` property of the report, open it, select **Add New Data Source**, and choose [**SqlDataSource Component**]({%slug telerikreporting/designing-reports/connecting-to-data/data-source-components/sqldatasource-component/overview%}).
+1. Navigate to the `DataSource` property of the report, open it, select **Add New Data Source**, and choose [**SqlDataSource Component**](slug:telerikreporting/designing-reports/connecting-to-data/data-source-components/sqldatasource-component/overview).
 
 1. Set up the data connection to the AdventureWorks database and save it so you can use it later when creating the master report. Click **Next**. Enter the following SQL statement:
 
@@ -60,7 +65,7 @@ The examples require an AdventureWorks database and a configured SQL data connec
 
    Click **Finish** in the **DataSource** wizard.
 
-1. Remove the page header and page footer sections. Open the [Data Explorer]({%slug telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/data-explorer%}) and add the **ProductNumber** and **Name** fields to the detail section of the report.
+1. Remove the page header and page footer sections. Open the [Data Explorer](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/data-explorer) and add the **ProductNumber** and **Name** fields to the detail section of the report.
 
 The detail report in the designer will now look like the following.
 
@@ -87,9 +92,9 @@ Create a report parameter and a filter that uses the report parameter. The maste
 The master report will contain only a simple listing of product categories.
 
 1. Add a new report item to the project and name it **MasterReport**.
-1. The [Report Wizard]({%slug telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/report-wizards/band-report-wizard/overview%}) opens when you select **Telerik Report [VERSION] Wizard - Band Report Wizard**.
+1. The [Report Wizard](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/report-wizards/band-report-wizard/overview) opens when you select **Telerik Report [VERSION] Wizard - Band Report Wizard**.
 
-1. On the **Choose Data Source** page of the wizard, click the **Add New Data Source** button and select [**SqlDataSource Component**]({%slug telerikreporting/designing-reports/connecting-to-data/data-source-components/sqldatasource-component/overview%}). On the **Choose Your Data Connection** page of the wizard, select the saved database connection you created for the detail report. Click the **Next** button.
+1. On the **Choose Data Source** page of the wizard, click the **Add New Data Source** button and select [**SqlDataSource Component**](slug:telerikreporting/designing-reports/connecting-to-data/data-source-components/sqldatasource-component/overview). On the **Choose Your Data Connection** page of the wizard, select the saved database connection you created for the detail report. Click the **Next** button.
 
 1. Enter the following SQL statement and click the **Next** button:
 
@@ -106,8 +111,8 @@ This step ties both reports together by using a `SubReport` to display the detai
 The detail report uses the parameter to filter the data to products for the specified product category only.
 
 1. Resize the detail section to create some vertical room for a `SubReport` item.
-1. Drag a [`SubReport`]({%slug telerikreporting/designing-reports/report-structure/subreport%}) from the Toolbox to the detail section of the report.
-1. In the **Properties** window for the `SubReport`, open the [**ReportSource**]({%slug telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/load-report-dialog%}) dialog, select **Type name** ([`TypeReportSource`](/api/Telerik.Reporting.TypeReportSource)), and set it to the **DetailReport**. Build the project first if **DetailReport** does not appear in the list.
+1. Drag a [`SubReport`](slug:telerikreporting/designing-reports/report-structure/subreport) from the Toolbox to the detail section of the report.
+1. In the **Properties** window for the `SubReport`, open the [**ReportSource**](slug:telerikreporting/designing-reports/report-designer-tools/desktop-designers/tools/load-report-dialog) dialog, select **Type name** ([`TypeReportSource`](/api/Telerik.Reporting.TypeReportSource)), and set it to the **DetailReport**. Build the project first if **DetailReport** does not appear in the list.
 1. Click the **Edit Parameters** button to display the **Edit Parameters** dialog.
 1. Click the **New** button to define a parameter.
 1. Set the **Parameter Name** to **ProductCategoryID** and the parameter value to **=Fields.ProductCategoryID**.

@@ -52,6 +52,6 @@ Formatting a value with the `FormatWithCulture` expression function can help whe
 
 ## See Also
 
-* [Automatic layout with anchoring and docking]({%slug telerikreporting/designing-reports/report-structure/automatic-layout-(dock-and-anchor)%})
-* [Formatting values with text functions]({%slug telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/text-functions%})
-* [Localizing reports]({%slug telerikreporting/designing-reports/localizing-reports%})
+* [Automatic layout with anchoring and docking](slug:telerikreporting/designing-reports/report-structure/automatic-layout-(dock-and-anchor))
+* [Formatting values with text functions](slug:telerikreporting/designing-reports/connecting-to-data/expressions/expressions-reference/functions/text-functions)
+* [Localizing reports](slug:telerikreporting/designing-reports/localizing-reports)

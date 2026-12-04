@@ -58,7 +58,7 @@ For Blazor applications, the `Telerik.WebReportDesigner.Blazor` NuGet package in
 
 For the available distribution methods after November 11, 2026, see [publishing the Reporting Kendo bundle after the CDN change](slug:publishing-reporting-kendo-bundle-after-cdn-change).
 
-For applications that do not use the Blazor package, load jQuery first (for example, `https://code.jquery.com/jquery-{{site.jqueryversion}}.min.js`), then add the following scripts in order. Use the REST service that hosts your Web Report Designer:
+For all applications, including Blazor, load jQuery first (for example, `https://code.jquery.com/jquery-{{site.jqueryversion}}.min.js`). Then load Kendo UI, the Report Viewer, and the Web Report Designer scripts in that order. For applications that do not use the Blazor package, use the following URLs with the REST service that hosts your Web Report Designer:
 
 1. Kendo UI: `https://cdn.jsdelivr.net/npm/@progress/kendo-ui@{{site.kendosubsetversion}}/umd/kendo.all.min.js`
 1. Report Viewer: `/api/reportdesigner/resources/js/telerikReportViewer`

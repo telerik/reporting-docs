@@ -1,5 +1,5 @@
 ---
-title: Basic Concepts in Telerik Reporting
+title: Basic Concepts in Telerik Reportingtest
 page_title: Basic Concepts and Logic
 description: "Learn more about the concepts and logic behind Telerik Reporting. Get general knowledge on what Telerik Reporting is, how you may create reports, connect them to data, and preview the results."
 slug: on-telerik-reporting

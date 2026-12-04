@@ -22,8 +22,6 @@ Copy the file from `C:\Program Files (x86)\Progress\Telerik Reporting {{site.sui
 
 See [why the Reporting subsets avoid separate Kendo license validation](slug:kendo-jquery-license-warning-aspnetcore-reporting#cause).
 
-> note The separate Kendo UI script from the public CDN used for the Web Report Designer is not prelicensed. Apply your Kendo UI for jQuery license as described in [Setting Up Your License Key](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/using-license-code).
-
 ## HTML5 Report Viewer
 
 Add the following assets to the page in order. The Kendo UI script provides the viewer's Kendo UI assets, so do not also load a separate Kendo UI script.
@@ -90,7 +88,7 @@ For applications that do not use the Blazor package, add the following assets to
 	<script src="https://cdn.jsdelivr.net/npm/@progress/telerik-web-report-designer@{{site.spaviewerversion}}/dist/js/webReportDesigner.min.js"></script>
 	```
 
-Keep the package versions aligned with the Web Report Designer REST service. The Web Report Designer npm package does not contain the Report Viewer resources.
+Note that the version of the NPM packages is different from that of the NuGet packages, thus the version numbers will be slightly different for the NPM packages from that of the version of the Web Report Designer REST service. The Web Report Designer npm package does not contain the Report Viewer resources.
 
 Alternatively, after loading jQuery, use the following URLs with the REST service that hosts your Web Report Designer:
 

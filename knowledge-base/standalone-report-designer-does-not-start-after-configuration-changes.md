@@ -26,6 +26,8 @@ Quotation marks inside an XML attribute can terminate the attribute value before
 
 ## Solution
 
+Locate the configuration file for your designer version. For .NET Framework, use `[InstallDir]/Report Designer/Telerik.ReportDesigner.exe.config`. For .NET, use `[InstallDir]/Report Designer/.NET/Telerik.ReportDesigner.Net.dll.config`. Replace `[InstallDir]` with your Telerik Reporting installation directory.
+
 Before modifying the configuration file, create a backup copy. Then correct the XML and restart the designer.
 
 Escape quotation marks inside a connection string attribute with `&quot;`. For example:

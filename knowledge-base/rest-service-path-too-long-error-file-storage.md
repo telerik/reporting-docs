@@ -10,9 +10,9 @@ res_type: kb
 
 ## Environment
 
-| Version | Product | Author | 
-| ---- | ---- | ---- | 
-| 20.2.26.1007 | Telerik Reporting |[Desislava Yordanova](https://www.telerik.com/blogs/author/desislava-yordanova)| 
+| Version      | Product           | Author                                                                          |
+| ------------ | ----------------- | ------------------------------------------------------------------------------- |
+| 20.2.26.1007 | Telerik Reporting | [Desislava Yordanova](https://www.telerik.com/blogs/author/desislava-yordanova) |
 
 ## Description
 
@@ -61,5 +61,5 @@ The short-path configuration does not make `FileStorage` suitable for a multi-in
 
 ## See Also
 
-* [Implementing the ReportsController in an ASP.NET application]({%slug telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/asp.net-web-api-implementation/how-to-implement-the-reportscontroller-in-an-application%})
-* [Configuring REST Service storage]({%slug telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/rest-service-storage/overview%})
+* [Implementing the ReportsController in an ASP.NET application](slug:telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/asp.net-web-api-implementation/how-to-implement-the-reportscontroller-in-an-application)
+* [Configuring REST Service storage](slug:telerikreporting/using-reports-in-applications/host-the-report-engine-remotely/telerik-reporting-rest-services/rest-service-storage/overview)
